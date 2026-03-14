@@ -6,3 +6,6 @@ airflow.db-shm
 airflow.db-wal
 simple_auth_manager_passwords.json.generated
 note
+
+dags/__pycache__
+project_setup.md
